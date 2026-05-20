@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
-#include <math.h>
 
 void criptografa(char *linha);
 void descritografa(char *linha);
@@ -15,7 +14,7 @@ int main(){
 
     int conta = 0;
     char saida;
-    char entrada[50];
+    char entrada[1024];
 
 
     // definindo as entradas e saida do arquivos 
@@ -89,13 +88,13 @@ void criptografa(char *linha){
             linha[i] = linha[i] + 5;
         }else if(perfeito(i) == 1){
 
-            linha[i] = linha[i] + 7;
+            linha[i] = linha[i] ^ 7;
         }else if(i % 10 == 0){
 
             linha[i] = linha[i] - 1;
         }else if(i % 2 == 0){
 
-            linha[i] = linha[i] -2;
+            linha[i] = linha[i] - 2;
         }else{
 
             linha[i] = linha[i] - 3;
@@ -118,7 +117,7 @@ void descritografa(char *linha){
             linha[i] = linha[i] - 5;
         }else if(perfeito(i) == 1){
 
-            linha[i] = linha[i] - 7;
+            linha[i] = linha[i] ^ 7;
         }else if(i % 10 == 0){
 
             linha[i] = linha[i] + 1;
