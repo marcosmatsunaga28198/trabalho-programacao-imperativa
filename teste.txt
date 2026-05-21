@@ -1,3 +1,4 @@
-bom dia isso e um teste para
-ver se vai dar bom o parada de
-criptografia e descriptografia.
+bom dia, 
+isso e um teste para ver se o programa está
+funcionado no windowns
+vamos rezar a deus para que tudo de de certo
